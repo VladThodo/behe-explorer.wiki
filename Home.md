@@ -25,6 +25,8 @@ Well,it does  things like any other internet browsers.
 
 ### What engine does it use?
 For keeping it small and fexible, BeHe ExploreR uses the default android webkit.Maybe someday we will create two versions of it: one based on android default webkit,and one based on Crosswalk.But until then we want to keep it as small as possible.
+### Scrrenshots
+Take a look at BeHe ExploreR!
 
 ---
 
